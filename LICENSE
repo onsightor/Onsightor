@@ -1,0 +1,59 @@
+ONSIGHTOR FREE LICENCE
+Version 1.0, 8 December 2026
+
+Copyright (c) 2026 Onsightor (https://onsightor.com). All rights reserved.
+
+Onsightor's free edition is free to use, but it is not open-source software. This licence says what you may and may
+not do with it. By installing or using Onsightor you accept it.
+
+1. What you may do
+   a. Install and use Onsightor free of charge, on a server you control, to measure websites that you own and run
+      yourself, personal or for your own business.
+   b. Use it within the limits of the free edition: up to 5 websites and one sign-in account per installation.
+   c. Keep copies for backups and for moving your own installation to another server.
+
+2. What you may not do
+   a. Install, run or host Onsightor for anyone else, such as clients, customers or other organisations, or measure
+      websites that you don't own and run yourself, whether paid or free.
+   b. Sell, resell, rent, lease, lend or sublicense Onsightor, or any copy, part or changed version of it.
+   c. Offer Onsightor, or anything built on it, to others as a hosted or managed service, or include it in a product
+      or service you provide to others.
+   d. Distribute or publish Onsightor, or any copy, part or changed version of it, for a fee or for free, or offer it
+      for download anywhere other than onsightor.com.
+   e. Change, adapt, translate, decompile or reverse engineer Onsightor, except for the settings in
+      config/config.php.
+   f. Remove, bypass, disable or change the limits of the free edition, the update and licence checks, or any
+      copyright, licence or attribution notice.
+   g. Use the name Onsightor, its logo or anything confusingly similar for your own product or service, or suggest
+      that your use is endorsed by Onsightor.
+   h. Use Onsightor in breach of the law, including data-protection and privacy laws.
+
+3. Ownership
+   Onsightor is licensed, not sold. Onsightor keeps all rights, title and interest in the software, its name and logo.
+   All rights not expressly granted here are reserved.
+
+4. Ending this licence
+   This licence ends automatically if you break it. Onsightor may then, without notice:
+   a. ban your installation;
+   b. stop it from receiving updates, announcements and other services, and refuse you downloads;
+   c. ban every domain connected to it: the domain of its dashboard and every website it measures.
+   When the licence ends, you must stop using Onsightor and delete every copy.
+
+5. Third-party parts
+   Some bundled parts are made by others and keep their own licences: see THIRD-PARTY-NOTICES.txt. Nothing in this
+   licence limits your rights under those licences for those parts.
+
+6. No warranty
+   Onsightor is provided "as is", without warranty of any kind, express or implied, including fitness for a particular
+   purpose and non-infringement. No support is offered; the guides at https://onsightor.com/docs are the only help.
+
+7. Limitation of liability
+   As far as the law allows, Onsightor is not liable for any damage or loss of any kind arising from the use of, or
+   inability to use, the software, including loss of data, profits or business.
+
+8. Future versions
+   Future versions of Onsightor may come with different terms. The terms included with the copy you installed apply to
+   that copy.
+
+9. Contact
+   https://onsightor.com/contact
